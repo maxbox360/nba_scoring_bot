@@ -2,8 +2,8 @@ name: Run NBA Scoring Bot
 
 on:
   schedule:
-    - cron: "0 22 * 10-12 * "
-    - cron: "0 22 * 1-4 *"
+    - cron: "17 22 * 10-12 *"
+    - cron: "17 22 * 1-4 *"
   workflow_dispatch:
 
 permissions:
